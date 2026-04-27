@@ -1,0 +1,13 @@
+ when someone visits "/" url , make "index.html" in frontend is invoked , make nessary change in app.py, sample is given below
+
+This mounts the "frontend" directory to the root path "/".
+html=True tells FastAPI to automatically serve "index.html" when someone visits "/"
+app.mount("/", StaticFiles(directory="frontend", html=True), name="frontend")
+
+from fastapi.staticfiles import StaticFiles # <-- NEW IMPORT
+
+make changes in js file if needed
+change in the JS file:
+ 
+run under src folder
+python -m uvicorn app:app --reload --port 8001

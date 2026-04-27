@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Model artifacts (large binary files - store separately e.g. via DVC or Git LFS)
+*.sav
+*.pkl
+
+# Data files
+*.csv
+*.npy
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
